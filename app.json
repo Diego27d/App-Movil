@@ -1,0 +1,16 @@
+{
+  "name": "App",
+  "slug": "App"
+  ,
+  "expo": {
+  "android": {
+    "permissions": ["ACCESS_FINE_LOCATION"]
+  },
+  "ios": {
+    "infoPlist": {
+      "NSLocationWhenInUseUsageDescription": "Esta app necesita acceder a tu ubicación para participar en retos."
+    }
+  }
+}
+
+}

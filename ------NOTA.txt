@@ -1,0 +1,20 @@
+Instalar npx expo install expo-image-picker
+Esto sirve para las fotos de perfil
+
+npx expo install @react-navigation/native
+npx expo install react-native-screens react-native-safe-area-context react-native-gesture-handler react-native-reanimated
+npx expo install @react-navigation/native-stack
+npx expo install @react-navigation/bottom-tabs
+npx expo install react-native-vector-icons
+
+npx expo install @react-native-community/datetimepicker
+
+npm install @react-native-picker/picker //Desplegable
+
+npx expo install expo-location 
+
+npm install react-native-keyboard-aware-scroll-view //sirve para cuando un cuadro de texto queda tapado por el teclado lo hace visible
+
+npm install react-native-chart-kit
+
+npm install react-native-svg
