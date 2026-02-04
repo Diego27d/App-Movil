@@ -31,7 +31,7 @@ const ParticipacionReto = ({ navigation }) => {
       [
         { text: 'Cámara', onPress: tomarFoto },
         { text: 'Galería', onPress: seleccionarDesdeGaleria },
-        { text: 'Cancelar', style: 'cancel' },
+        { text: 'Cancelar', style: 'cancel' }, 
       ],
       { cancelable: true }
     );

@@ -1,7 +1,5 @@
 import React from "react";
 import { createStackNavigator } from "@react-navigation/stack";
-
-
 import HomeMaterial from "../screens/AltaMateriales/HomeMaterial";
 import CrearMaterial from "../screens/AltaMateriales/CrearMaterial";
 import ViewMateriales from "../screens/AltaMateriales/ViewMateriales";

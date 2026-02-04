@@ -37,7 +37,7 @@ const RegisterUser = ({ navigation }) => {
     }
 
     const res = await ImagePicker.launchImageLibraryAsync({ //Muestra la galeria 
-      mediaTypes: ImagePicker.MediaTypeOptions.Images, //Permite seleccionar solo imagenes
+      mediaTypes: ImagePicker.Images, //Permite seleccionar solo imagenes
       quality: 1, //calidad de la imagen
       allowsEditing: true, //Permite editar la imagen antes de seleccionarla
       aspect: [1,1], //Es el estilo de la imagen
